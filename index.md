@@ -4,7 +4,7 @@ title: Swinglings Privacy Policy
 
 # Swinglings Privacy Policy
 
-_Last updated: 27 October 2026_
+_Last updated: 23 November 2026_
 
 This Privacy Policy describes how information is collected and used when you use Swinglings (the
 "Game"), developed by d146 ("we", "us" or "our"). By using the Game, you agree to the practices
@@ -35,12 +35,19 @@ Privacy policies: <https://policies.google.com/privacy> and <https://www.apple.c
 profile name and scores are shared with Google in order to display leaderboards.
 Privacy policy: <https://policies.google.com/privacy>
 
+**Apple Game Center (leaderboards, iPhone and iPad).** If you are signed in to Game Center, your Game
+Center nickname and scores are shared with Apple in order to display leaderboards. You can sign out
+or change your Game Center settings at any time in the Settings app.
+Privacy policy: <https://www.apple.com/legal/privacy/>
+
 ## 3. Date and Time Requests
-The Game requests the current date and time from www.google.com, or from www.cloudflare.com if Google
-cannot be reached, so that daily rewards and seasonal events follow the actual calendar. These
-requests do not include any information about you or your device. As with any internet request, the
-receiving server can see your IP address.
-Privacy policies: <https://policies.google.com/privacy> and <https://www.cloudflare.com/privacypolicy/>
+The Game requests the current date and time from our own website, d146verygood.github.io (hosted by
+GitHub), so that daily rewards and seasonal events follow the actual calendar. Versions released
+before December 2026 requested it from www.google.com, or from www.cloudflare.com if Google could not
+be reached. These requests do not include any information about you or your device. As with any
+internet request, the receiving server can see your IP address.
+Privacy policies: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>,
+<https://policies.google.com/privacy> and <https://www.cloudflare.com/privacypolicy/>
 
 ## 4. Advertising Identifier and Your Choices
 On iPhone and iPad, the Game requests your permission before accessing the advertising identifier, in
