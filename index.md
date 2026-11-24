@@ -4,7 +4,7 @@ title: Swinglings Privacy Policy
 
 # Swinglings Privacy Policy
 
-_Last updated: 23 November 2026_
+_Last updated: 24 November 2026_
 
 This Privacy Policy describes how information is collected and used when you use Swinglings (the
 "Game"), developed by d146 ("we", "us" or "our"). By using the Game, you agree to the practices
@@ -44,7 +44,8 @@ Privacy policy: <https://www.apple.com/legal/privacy/>
 The Game requests the current date and time from our own website, d146verygood.github.io (hosted by
 GitHub), so that daily rewards and seasonal events follow the actual calendar. Versions released
 before December 2026 requested it from www.google.com, or from www.cloudflare.com if Google could not
-be reached. These requests do not include any information about you or your device. As with any
+be reached. The Game also requests the newest version number from the same website, to ask you to update
+when a new version is available. These requests do not include any information about you or your device. As with any
 internet request, the receiving server can see your IP address.
 Privacy policies: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>,
 <https://policies.google.com/privacy> and <https://www.cloudflare.com/privacypolicy/>
