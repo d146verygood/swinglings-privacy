@@ -4,7 +4,7 @@ title: Swinglings Privacy Policy
 
 # Swinglings Privacy Policy
 
-_Last updated: 24 November 2026_
+_Last updated: 3 December 2026_
 
 This Privacy Policy describes how information is collected and used when you use Swinglings (the
 "Game"), developed by d146 ("we", "us" or "our"). By using the Game, you agree to the practices
@@ -39,6 +39,8 @@ Privacy policy: <https://policies.google.com/privacy>
 Center nickname and scores are shared with Apple in order to display leaderboards. You can sign out
 or change your Game Center settings at any time in the Settings app.
 Privacy policy: <https://www.apple.com/legal/privacy/>
+
+**Cloud save.** Your game progress (coins, gems, items you own, settings and records) is saved to your own account so it comes back if you reinstall the Game or change phones: on Android in Google Play Games Saved Games (stored in your Google account), on iPhone and iPad in your iCloud account. We cannot see or access this data. You can delete it from your Play Games profile or Google Account, or in iCloud settings on your device.
 
 ## 3. Date and Time Requests
 The Game requests the current date and time from our own website, d146verygood.github.io (hosted by
